@@ -29,7 +29,7 @@ class GeminiClient:
         try:
             # Using gemstone-2.0-flash as it supports google_search tool
             response = self.client.models.generate_content(
-                model='gemini-2.0-flash',
+                model='gemini-flash-latest',
                 contents=prompt,
                 config=types.GenerateContentConfig(
                     tools=[types.Tool(google_search=types.GoogleSearch())]
